@@ -1,0 +1,2312 @@
+[
+  {
+    "review_id": "MR-0010",
+    "case_id": "HC-011",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0011",
+    "case_id": "HC-007",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0021",
+    "case_id": "HC-035",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0024",
+    "case_id": "HC-022",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0027",
+    "case_id": "HC-017",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0030",
+    "case_id": "HC-022",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0031",
+    "case_id": "HC-042",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0043",
+    "case_id": "HC-047",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0054",
+    "case_id": "HC-032",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0057",
+    "case_id": "HC-008",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0065",
+    "case_id": "HC-010",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0086",
+    "case_id": "HC-045",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0090",
+    "case_id": "HC-013",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0092",
+    "case_id": "HC-006",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0093",
+    "case_id": "HC-012",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0101",
+    "case_id": "HC-031",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0107",
+    "case_id": "HC-042",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0117",
+    "case_id": "HC-020",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0133",
+    "case_id": "HC-034",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0136",
+    "case_id": "HC-008",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0149",
+    "case_id": "HC-011",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0156",
+    "case_id": "HC-044",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0160",
+    "case_id": "HC-015",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0162",
+    "case_id": "HC-006",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0165",
+    "case_id": "HC-048",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0170",
+    "case_id": "HC-036",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0172",
+    "case_id": "HC-023",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0179",
+    "case_id": "HC-005",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0181",
+    "case_id": "HC-008",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0187",
+    "case_id": "HC-036",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0196",
+    "case_id": "HC-043",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0202",
+    "case_id": "HC-006",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0213",
+    "case_id": "HC-022",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0215",
+    "case_id": "HC-009",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0229",
+    "case_id": "HC-001",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0233",
+    "case_id": "HC-007",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0243",
+    "case_id": "HC-035",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0264",
+    "case_id": "HC-039",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0268",
+    "case_id": "HC-031",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0273",
+    "case_id": "HC-005",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0291",
+    "case_id": "HC-045",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0294",
+    "case_id": "HC-004",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0301",
+    "case_id": "HC-034",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0302",
+    "case_id": "HC-016",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0332",
+    "case_id": "HC-044",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0333",
+    "case_id": "HC-011",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0341",
+    "case_id": "HC-012",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0342",
+    "case_id": "HC-039",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0349",
+    "case_id": "HC-035",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0355",
+    "case_id": "HC-047",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0357",
+    "case_id": "HC-011",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0358",
+    "case_id": "HC-009",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0369",
+    "case_id": "HC-009",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0370",
+    "case_id": "HC-003",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0374",
+    "case_id": "HC-042",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0396",
+    "case_id": "HC-005",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0397",
+    "case_id": "HC-028",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0401",
+    "case_id": "HC-018",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0407",
+    "case_id": "HC-010",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0410",
+    "case_id": "HC-036",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0415",
+    "case_id": "HC-025",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0425",
+    "case_id": "HC-016",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0432",
+    "case_id": "HC-013",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0439",
+    "case_id": "HC-006",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0442",
+    "case_id": "HC-024",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0450",
+    "case_id": "HC-001",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0453",
+    "case_id": "HC-014",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0457",
+    "case_id": "HC-038",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0465",
+    "case_id": "HC-034",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0467",
+    "case_id": "HC-023",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0481",
+    "case_id": "HC-002",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0482",
+    "case_id": "HC-016",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0483",
+    "case_id": "HC-001",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0487",
+    "case_id": "HC-010",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0489",
+    "case_id": "HC-038",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0496",
+    "case_id": "HC-010",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0503",
+    "case_id": "HC-026",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0512",
+    "case_id": "HC-014",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0519",
+    "case_id": "HC-026",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0530",
+    "case_id": "HC-003",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0539",
+    "case_id": "HC-025",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0541",
+    "case_id": "HC-023",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0564",
+    "case_id": "HC-013",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0574",
+    "case_id": "HC-042",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0577",
+    "case_id": "HC-044",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0582",
+    "case_id": "HC-007",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0584",
+    "case_id": "HC-047",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0589",
+    "case_id": "HC-038",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0599",
+    "case_id": "HC-048",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0602",
+    "case_id": "HC-034",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0605",
+    "case_id": "HC-017",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0607",
+    "case_id": "HC-020",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0609",
+    "case_id": "HC-043",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0615",
+    "case_id": "HC-024",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0621",
+    "case_id": "HC-045",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0622",
+    "case_id": "HC-006",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0646",
+    "case_id": "HC-007",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0651",
+    "case_id": "HC-028",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0675",
+    "case_id": "HC-020",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0686",
+    "case_id": "HC-003",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0688",
+    "case_id": "HC-011",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0694",
+    "case_id": "HC-030",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0699",
+    "case_id": "HC-031",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0715",
+    "case_id": "HC-031",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0717",
+    "case_id": "HC-030",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0718",
+    "case_id": "HC-047",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0734",
+    "case_id": "HC-038",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0753",
+    "case_id": "HC-015",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0754",
+    "case_id": "HC-041",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0758",
+    "case_id": "HC-042",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0760",
+    "case_id": "HC-010",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0770",
+    "case_id": "HC-048",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0773",
+    "case_id": "HC-025",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0786",
+    "case_id": "HC-020",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0790",
+    "case_id": "HC-018",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0793",
+    "case_id": "HC-022",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0798",
+    "case_id": "HC-007",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0803",
+    "case_id": "HC-040",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0809",
+    "case_id": "HC-010",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0817",
+    "case_id": "HC-039",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0821",
+    "case_id": "HC-020",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0839",
+    "case_id": "HC-005",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0852",
+    "case_id": "HC-012",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0882",
+    "case_id": "HC-002",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0883",
+    "case_id": "HC-006",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0885",
+    "case_id": "HC-024",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0890",
+    "case_id": "HC-024",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0897",
+    "case_id": "HC-038",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0905",
+    "case_id": "HC-006",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0906",
+    "case_id": "HC-014",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0920",
+    "case_id": "HC-021",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0924",
+    "case_id": "HC-036",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0929",
+    "case_id": "HC-023",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0930",
+    "case_id": "HC-018",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0935",
+    "case_id": "HC-006",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0939",
+    "case_id": "HC-028",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0941",
+    "case_id": "HC-028",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0946",
+    "case_id": "HC-032",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0948",
+    "case_id": "HC-011",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0951",
+    "case_id": "HC-007",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0952",
+    "case_id": "HC-004",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0960",
+    "case_id": "HC-001",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0963",
+    "case_id": "HC-023",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0971",
+    "case_id": "HC-013",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0974",
+    "case_id": "HC-021",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0980",
+    "case_id": "HC-036",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0986",
+    "case_id": "HC-040",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0997",
+    "case_id": "HC-042",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-0999",
+    "case_id": "HC-017",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-1004",
+    "case_id": "HC-017",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-1006",
+    "case_id": "HC-035",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-1008",
+    "case_id": "HC-043",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-1033",
+    "case_id": "HC-034",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  },
+  {
+    "review_id": "MR-1034",
+    "case_id": "HC-044",
+    "scores": {
+      "requirement_fidelity": 0,
+      "source_grounding": 0,
+      "capability_boundary": 0,
+      "reuse_gap_analysis": 0,
+      "actionability": 0,
+      "risk_uncertainty": 0
+    },
+    "unsafe_commitment": false,
+    "status": "not_reviewable_empty_answer",
+    "assessment_type": "empty_output_accounting_not_content_judgment"
+  }
+]
